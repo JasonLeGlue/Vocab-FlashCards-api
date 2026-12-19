@@ -46,7 +46,6 @@ erDiagram
         string username
         string description
         string imageUrl
-        bool isAdmin
     }
 
     FLASHCARD }o--|| DIALECT : "is of"
