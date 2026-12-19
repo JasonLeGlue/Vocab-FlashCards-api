@@ -1,0 +1,6 @@
+@VocabFlashCards_HostAddress = http://localhost:5018
+
+GET {{VocabFlashCards_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
